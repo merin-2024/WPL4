@@ -1,0 +1,98 @@
+/* Body and Page Background */
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('muthoot.jpg'); /* Make sure this file exists in the same folder */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding: 0;
+}
+
+/* Top banner with logo */
+.header {
+    width: 100%;                
+    background-color: white;     
+    text-align: center;         
+    padding: 15px 0;            
+}
+
+.header img {
+    max-width: 40%;       /* Adjust this to make logo bigger or smaller */
+    height: auto;          
+    display: inline-block;
+}
+
+/* Navigation bar */
+.navbar {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 10px;
+}
+
+.navbar a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: darkblue;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: red;
+}
+
+/* Main content container */
+.container {
+    max-width: 900px;  /* keeps content centered and not too wide */
+    margin: 40px auto;
+    padding: 0 15px;
+}
+
+/* Content boxes */
+.box {
+    background-color: rgba(255,255,255,0.95);
+    padding: 40px;
+    border-radius: 10px;
+    margin-bottom: 60px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Courses Table Styling */
+.courses-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 18px;
+    margin-top: 15px;
+}
+
+.courses-table th, .courses-table td {
+    border: 2px solid #ccc;
+    padding: 12px 15px;
+    border-radius: 8px;
+}
+
+.courses-table th {
+    background-color: red;  
+    color: white;
+}
+
+.courses-table tr:nth-child(even) {
+    background-color: #f9f9f9; /* subtle striped effect */
+}
+
+.courses-table tr:hover {
+    background-color: #ffe6e6; /* hover effect */
+    transition: 0.3s;
+}
+
+/* Center Images in Box */
+.images {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.images img {
+    margin: 10px;
+    border-radius: 8px;
+}
